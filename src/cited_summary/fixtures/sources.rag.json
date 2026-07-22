@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "label": "LinkedIn",
+    "text": "Software engineer with 8 years of experience. Currently works at a fintech company on payments infrastructure. Previously at a healthcare startup."
+  },
+  {
+    "id": 2,
+    "label": "Archives record",
+    "text": "Volunteered in the city archives department for two years, digitizing historical municipal records and maintaining the catalog index."
+  },
+  {
+    "id": 3,
+    "label": "Volunteering profile",
+    "text": "Regular volunteer at a local animal shelter on weekends. Fosters rescue dogs."
+  },
+  {
+    "id": 4,
+    "label": "Conference bio",
+    "text": "Spoke at PayTech Conf 2024 on idempotency in payment retry systems. Maintains a small open-source library for ledger reconciliation."
+  },
+  {
+    "id": 5,
+    "label": "University alumni page",
+    "text": "Graduated with a BS in computer science. Was treasurer of the hiking club senior year."
+  },
+  {
+    "id": 6,
+    "label": "Race results",
+    "text": "Finished the 2023 riverside 10K in 52 minutes, running for the animal shelter's fundraising team."
+  },
+  {
+    "id": 7,
+    "label": "Meetup bio",
+    "text": "Co-organizes the monthly TypeScript meetup downtown. Enjoys pairing on gnarly type puzzles."
+  },
+  {
+    "id": 8,
+    "label": "Library newsletter",
+    "text": "Thanked among volunteers who helped move the local-history reading room during the library renovation."
+  },
+  {
+    "id": 9,
+    "label": "Company blog (unrelated)",
+    "text": "Our fintech company announced a new office in Austin with a rooftop garden and expanded parental leave policy."
+  },
+  {
+    "id": 10,
+    "label": "News blurb (unrelated)",
+    "text": "The city council approved a budget increase for road maintenance and two new bus routes starting next spring."
+  },
+  {
+    "id": 11,
+    "label": "Different person (distractor)",
+    "text": "Dana is a pastry chef who recently opened a bakery specializing in sourdough croissants and seasonal fruit tarts."
+  },
+  {
+    "id": 12,
+    "label": "Different person (distractor)",
+    "text": "Sam has 8 years of experience as a civil engineer and volunteers coaching a youth soccer league on weekends."
+  },
+  {
+    "id": 13,
+    "label": "Recipe site (unrelated)",
+    "text": "This weeknight lentil curry comes together in 30 minutes and freezes beautifully for meal prep."
+  },
+  {
+    "id": 14,
+    "label": "Product review (unrelated)",
+    "text": "The new trail running shoes offer excellent grip on wet rock but run half a size small."
+  },
+  {
+    "id": 15,
+    "label": "Podcast appearance",
+    "text": "Guest on the Payments Uncut podcast discussing why double-entry bookkeeping still matters in modern ledgers."
+  },
+  {
+    "id": 16,
+    "label": "Shelter newsletter",
+    "text": "Our longest-serving weekend volunteer celebrated a fifth foster adoption this year — congratulations!"
+  },
+  {
+    "id": 17,
+    "label": "Old blog post",
+    "text": "Wrote about lessons learned migrating a healthcare startup's patient portal off a legacy PHP monolith."
+  },
+  {
+    "id": 18,
+    "label": "Weather report (unrelated)",
+    "text": "Expect scattered showers through the weekend with a cold front bringing clearer skies by Monday."
+  },
+  {
+    "id": 19,
+    "label": "Different person (distractor)",
+    "text": "Priya curates the museum's photography archive and lectures on preservation of historical negatives."
+  },
+  {
+    "id": 20,
+    "label": "Hackathon page",
+    "text": "Team lead of the winning civic-tech hackathon entry: a search interface over digitized municipal records."
+  },
+  {
+    "id": 21,
+    "label": "Sports recap (unrelated)",
+    "text": "The home team clinched the division title behind a strong bullpen and a franchise-record 41 saves."
+  },
+  {
+    "id": 22,
+    "label": "Gardening forum (unrelated)",
+    "text": "Tomatoes need consistent watering and at least six hours of direct sun; mulch helps retain moisture."
+  },
+  {
+    "id": 23,
+    "label": "Charity gala program",
+    "text": "Recognized for organizing the silent auction that funded the animal shelter's new intake wing."
+  },
+  {
+    "id": 24,
+    "label": "Different person (distractor)",
+    "text": "Alex works in payments compliance at a large bank and spends weekends restoring vintage motorcycles."
+  }
+]

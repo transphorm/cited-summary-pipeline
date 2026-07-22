@@ -1,0 +1,56 @@
+[project]
+name = "cited-summary"
+version = "0.1.0"
+description = "CLI that produces a cited, independently-verified summary from unstructured sources."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=1.60",
+    "pydantic>=2.10",
+    "python-dotenv>=1.0",
+    "mcp[cli]>=1.2",
+]
+
+[project.scripts]
+cited-summary = "cited_summary.cli:main"
+cited-summary-eval = "cited_summary.eval_run:main"
+cited-summary-mcp = "cited_summary.mcp_server:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.9",
+    "pyright>=1.1.390",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cited_summary"]
+
+[tool.ruff]
+# ruff replaces black + flake8 + isort; format and lint from one config.
+line-length = 88
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+# The formatter governs code width; E501's remaining hits are verbatim prompt
+# strings that must not be reflowed (prompt drift would break cross-lang parity).
+ignore = ["E501"]
+
+[tool.pyright]
+# The `tsc --noEmit` of the port: strict, no untyped seams.
+include = ["src", "tests"]
+pythonVersion = "3.12"
+typeCheckingMode = "strict"
+
+[tool.pytest.ini_options]
+# Default run is unit-only (no Ollama). `-m model` opts into model-backed tests.
+addopts = "-m 'not model'"
+markers = [
+    "model: tests that need a running model backend (Ollama)",
+]
+testpaths = ["tests"]

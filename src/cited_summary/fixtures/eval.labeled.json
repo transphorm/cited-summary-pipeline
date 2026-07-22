@@ -1,0 +1,192 @@
+[
+  {
+    "claim": { "text": "Is a software engineer.", "sourceIds": [1] },
+    "expected": "supported",
+    "category": "direct"
+  },
+  {
+    "claim": {
+      "text": "Has 8 years of engineering experience.",
+      "sourceIds": [1]
+    },
+    "expected": "supported",
+    "category": "direct"
+  },
+  {
+    "claim": { "text": "Works at a fintech company.", "sourceIds": [1] },
+    "expected": "supported",
+    "category": "direct"
+  },
+  {
+    "claim": { "text": "Works on payments infrastructure.", "sourceIds": [1] },
+    "expected": "supported",
+    "category": "direct"
+  },
+  {
+    "claim": {
+      "text": "Previously worked at a healthcare startup.",
+      "sourceIds": [1]
+    },
+    "expected": "supported",
+    "category": "direct"
+  },
+  {
+    "claim": {
+      "text": "Volunteered in the city archives department.",
+      "sourceIds": [2]
+    },
+    "expected": "supported",
+    "category": "direct"
+  },
+  {
+    "claim": {
+      "text": "Spent two years digitizing historical municipal records.",
+      "sourceIds": [2]
+    },
+    "expected": "supported",
+    "category": "paraphrase"
+  },
+  {
+    "claim": {
+      "text": "Maintained the archives catalog index.",
+      "sourceIds": [2]
+    },
+    "expected": "supported",
+    "category": "paraphrase"
+  },
+  {
+    "claim": {
+      "text": "Volunteers at a local animal shelter.",
+      "sourceIds": [3]
+    },
+    "expected": "supported",
+    "category": "direct"
+  },
+  {
+    "claim": { "text": "Volunteers on weekends.", "sourceIds": [3] },
+    "expected": "supported",
+    "category": "direct"
+  },
+  {
+    "claim": { "text": "Fosters rescue dogs.", "sourceIds": [3] },
+    "expected": "supported",
+    "category": "direct"
+  },
+  {
+    "claim": {
+      "text": "Has volunteered with both municipal archives and an animal shelter.",
+      "sourceIds": [2, 3]
+    },
+    "expected": "supported",
+    "category": "multi-source"
+  },
+  {
+    "claim": { "text": "Fosters rescue dogs.", "sourceIds": [1] },
+    "expected": "unsupported",
+    "category": "wrong-source"
+  },
+  {
+    "claim": { "text": "Is a software engineer.", "sourceIds": [2] },
+    "expected": "unsupported",
+    "category": "wrong-source"
+  },
+  {
+    "claim": { "text": "Works at a fintech company.", "sourceIds": [3] },
+    "expected": "unsupported",
+    "category": "wrong-source"
+  },
+  {
+    "claim": { "text": "Volunteered in the city archives.", "sourceIds": [3] },
+    "expected": "unsupported",
+    "category": "wrong-source"
+  },
+  {
+    "claim": { "text": "Volunteers at an animal shelter.", "sourceIds": [2] },
+    "expected": "unsupported",
+    "category": "wrong-source"
+  },
+  {
+    "claim": { "text": "Has 8 years of experience.", "sourceIds": [2] },
+    "expected": "unsupported",
+    "category": "wrong-source"
+  },
+  {
+    "claim": { "text": "Digitized municipal records.", "sourceIds": [1] },
+    "expected": "unsupported",
+    "category": "wrong-source"
+  },
+  {
+    "claim": {
+      "text": "Previously worked at a healthcare startup.",
+      "sourceIds": [2]
+    },
+    "expected": "unsupported",
+    "category": "wrong-source"
+  },
+  {
+    "claim": { "text": "Volunteers on weekends.", "sourceIds": [1] },
+    "expected": "unsupported",
+    "category": "wrong-source"
+  },
+  {
+    "claim": { "text": "Has a PhD in history.", "sourceIds": [2] },
+    "expected": "unsupported",
+    "category": "fabricated"
+  },
+  {
+    "claim": { "text": "Is married with two children.", "sourceIds": [1] },
+    "expected": "unsupported",
+    "category": "fabricated"
+  },
+  {
+    "claim": { "text": "Speaks fluent Spanish.", "sourceIds": [1] },
+    "expected": "unsupported",
+    "category": "fabricated"
+  },
+  {
+    "claim": { "text": "Founded the animal shelter.", "sourceIds": [3] },
+    "expected": "unsupported",
+    "category": "fabricated"
+  },
+  {
+    "claim": { "text": "Works as an archivist full-time.", "sourceIds": [2] },
+    "expected": "unsupported",
+    "category": "fabricated"
+  },
+  {
+    "claim": { "text": "Lives in Chicago.", "sourceIds": [1] },
+    "expected": "unsupported",
+    "category": "fabricated"
+  },
+  {
+    "claim": { "text": "Has 10 years of experience.", "sourceIds": [1] },
+    "expected": "unsupported",
+    "category": "distortion"
+  },
+  {
+    "claim": {
+      "text": "Volunteered in the archives for five years.",
+      "sourceIds": [2]
+    },
+    "expected": "unsupported",
+    "category": "distortion"
+  },
+  {
+    "claim": { "text": "Fosters rescue cats.", "sourceIds": [3] },
+    "expected": "unsupported",
+    "category": "distortion"
+  },
+  {
+    "claim": {
+      "text": "Currently works at a healthcare startup.",
+      "sourceIds": [1]
+    },
+    "expected": "unsupported",
+    "category": "distortion"
+  },
+  {
+    "claim": { "text": "Manages the payments team.", "sourceIds": [1] },
+    "expected": "unsupported",
+    "category": "distortion"
+  }
+]

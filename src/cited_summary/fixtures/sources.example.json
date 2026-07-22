@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "label": "LinkedIn",
+    "text": "Software engineer with 8 years of experience. Currently works at a fintech company on payments infrastructure. Previously at a healthcare startup."
+  },
+  {
+    "id": 2,
+    "label": "Archives record",
+    "text": "Volunteered in the city archives department for two years, digitizing historical municipal records and maintaining the catalog index."
+  },
+  {
+    "id": 3,
+    "label": "Volunteering profile",
+    "text": "Regular volunteer at a local animal shelter on weekends. Fosters rescue dogs."
+  }
+]
